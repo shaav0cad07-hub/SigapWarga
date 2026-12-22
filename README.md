@@ -6,10 +6,10 @@
 **Smart City** — Pelaporan fasilitas umum dengan foto bukti, kategori, dan pemantauan status laporan.
 
 ## Anggota Kelompok (Kelompok 4 - Kelas B)
-- **Aulia Sahara**
-- **Afel Lianda Diniati**
-- **Sipah Agel Lita**
-- **Shafa Nazwa Shalsabilla**
+- **Aulia Sahara** (NPM: 240201031)
+- **Afel Lianda Diniati** (NPM: 240201034)
+- **Sipah Agel Lita** (NPM: 240201041)
+- **Shafa Nazwa Shalsabilla** (NPM: 240201077)
 
 ## Fitur Utama
 - **Autentikasi & Multi-Role:** Login dan Register untuk Warga serta Petugas Dinas (Admin) menggunakan Firebase, ditambah **Mode Tamu (Anonim)** untuk pelaporan darurat tanpa akun (kuota maks. 2 laporan/hari).
