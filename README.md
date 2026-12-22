@@ -25,8 +25,8 @@
 - **Backend & Penyimpanan:** Firebase (Authentication & Firestore), Room Database
 - **Background Process:** WorkManager
 
-## Akun Demo (Opsional untuk Pengujian)
-- **Admin / Petugas Dinas:** *(isi email & password dummy khusus demo, jangan pakai email pribadi)*
+## Akun Demo
+- **Admin / Petugas Dinas:**
 - **Warga / Tamu:** Bisa langsung mendaftar akun baru di aplikasi atau memilih **Mode Tamu**.
 
 ## Cara Menjalankan Proyek
