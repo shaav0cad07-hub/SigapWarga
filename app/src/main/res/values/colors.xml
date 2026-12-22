@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama SigapWarga (Mockup Baru) -->
+    <color name="sigap_navy">#1B365D</color>
+    <color name="sigap_navy_dark">#122540</color>
+    <color name="sigap_orange">#F37021</color>
+    <color name="sigap_orange_light">#FFF3EB</color>
+    <color name="sigap_sos_red">#D9381E</color>
+    <color name="sigap_sos_orange">#F25C2A</color>
+
+    <!-- Warna Latar & Teks Umum -->
+    <color name="bg_screen">#F5F7FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="border_light">#E2E8F0</color>
+
+    <!-- Status Badge -->
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_pending_text">#D97706</color>
+    <color name="status_done_bg">#DCFCE7</color>
+    <color name="status_done_text">#16A34A</color>
+
+    <!-- Alias Warna Kompatibilitas untuk Login, Add Report, & Detail Report -->
+    <color name="sigapwarga_primary">#1B365D</color>
+    <color name="sigapwarga_on_primary">#FFFFFF</color>
+    <color name="sigapwarga_accent">#F37021</color>
+    <color name="sigapwarga_text_primary">#1E293B</color>
+    <color name="sigapwarga_text_secondary">#64748B</color>
+    <color name="sigapwarga_image_bg">#F1F5F9</color>
+    <color name="sigapwarga_card_bg">#FFFFFF</color>
+    <color name="sigapwarga_card_stats_bg">#FFFFFF</color>
+    <color name="sigapwarga_divider">#E2E8F0</color>
+    <color name="sigapwarga_danger">#D9381E</color>
+</resources>

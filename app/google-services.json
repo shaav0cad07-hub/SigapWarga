@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "331274211165",
+    "project_id": "sigapwarga-ca384",
+    "storage_bucket": "sigapwarga-ca384.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331274211165:android:383b9bd5f70533e4d662b4",
+        "android_client_info": {
+          "package_name": "com.kelompok.sigapwarga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2xXRgs1jOmI24tIN1_i4CPeEV7uX3_o4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

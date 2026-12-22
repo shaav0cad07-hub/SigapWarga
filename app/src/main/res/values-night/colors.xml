@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama (Mode Gelap / Dark Mode Otomatis) -->
+    <color name="prior_primary">#93C5FD</color>
+    <color name="prior_on_primary">#0B1D36</color>
+    <color name="prior_accent">#5EEAD4</color>
+
+    <!-- Warna Teks -->
+    <color name="prior_text_primary">#F1F5F9</color>
+    <color name="prior_text_secondary">#94A3B8</color>
+
+    <!-- Warna Kartu, Pembatas & Placeholder -->
+    <color name="prior_card_stats_bg">#1E293B</color>
+    <color name="prior_card_bg">#1B2230</color>
+    <color name="prior_image_bg">#293241</color>
+    <color name="prior_divider">#334155</color>
+
+    <!-- Warna Status Laporan -->
+    <color name="prior_status_done">#4ADE80</color>
+    <color name="prior_status_process">#38BDF8</color>
+    <color name="prior_status_pending">#FBBF24</color>
+    <color name="prior_status_verify">#CBD5E1</color>
+    <color name="prior_danger">#F87171</color>
+</resources>

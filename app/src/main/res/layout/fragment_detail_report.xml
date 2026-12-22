@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/ivDetailPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"
+            android:background="@color/sigapwarga_image_bg" />
+
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/sigapwarga_text_primary" />
+
+        <TextView
+            android:id="@+id/tvDetailSectorType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/sigapwarga_accent"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDetailLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/sigapwarga_text_primary" />
+
+        <TextView
+            android:id="@+id/tvDetailReporterSync"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp"
+            android:textColor="@color/sigapwarga_text_secondary" />
+
+        <TextView
+            android:id="@+id/tvDetailStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/sigapwarga_primary" />
+
+        <TextView
+            android:id="@+id/tvDetailDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/sigapwarga_text_primary" />
+
+        <Button
+            android:id="@+id/btnOpenMaps"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Lihat Titik Lokasi di Google Maps" />
+
+        <LinearLayout
+            android:id="@+id/layoutAdminControls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="14dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Panel Tindak Lanjut Petugas (Admin):"
+                android:textStyle="bold"
+                android:textColor="@color/sigapwarga_text_primary"
+                android:layout_marginBottom="6dp" />
+
+            <Button
+                android:id="@+id/btnVerifyReport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Verifikasi Laporan Tamu (Menunggu Tindak Lanjut)" />
+
+            <Button
+                android:id="@+id/btnMarkProcessed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="2. Tandai Sedang Diproses Lapangan" />
+
+            <Button
+                android:id="@+id/btnMarkDone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="3. Tandai Selesai Diperbaiki" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnDeleteReport"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/sigapwarga_danger"
+            android:text="Hapus / Tolak Laporan"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
