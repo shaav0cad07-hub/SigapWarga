@@ -25,8 +25,10 @@
 - **Backend & Penyimpanan:** Firebase (Authentication & Firestore), Room Database
 - **Background Process:** WorkManager
 
-## Akun Demo
+## Akun Demo (Opsional untuk Pengujian)
 - **Admin / Petugas Dinas:**
+    - Email / Username: `admin1@sigapwarga.pringsewu.go.id`
+    - Password: `admin1`
 - **Warga / Tamu:** Bisa langsung mendaftar akun baru di aplikasi atau memilih **Mode Tamu**.
 
 ## Cara Menjalankan Proyek
