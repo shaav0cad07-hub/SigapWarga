@@ -34,7 +34,7 @@ class ReportSyncAndReminderWorker(
             if (uploadedCount > 0) {
                 showNotification(
                     notificationId = 301,
-                    title = "PriOr: $uploadedCount Laporan Offline Terkirim!",
+                    title = "SigapWarga: $uploadedCount Laporan Offline Terkirim!",
                     message = "Laporan tanpa kuota berhasil diunggah ke server real-time."
                 )
             }
@@ -44,7 +44,7 @@ class ReportSyncAndReminderWorker(
         if (unresolved.isNotEmpty()) {
             showNotification(
                 notificationId = 302,
-                title = "PriOr Pringsewu: ${unresolved.size} Laporan Menunggu",
+                title = "SigapWarga: ${unresolved.size} Laporan Menunggu",
                 message = "Laporan '${unresolved.first().title}' (${unresolved.first().district}) menunggu tindak lanjut."
             )
         }
@@ -53,13 +53,13 @@ class ReportSyncAndReminderWorker(
     }
 
     private fun showNotification(notificationId: Int, title: String, message: String) {
-        val channelId = "prior_pringsewu_channel"
+        val channelId = "sigapwarga_channel"
         val manager = applicationContext.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 channelId,
-                "Notifikasi Laporan PriOr",
+                "Notifikasi Laporan SigapWarga",
                 NotificationManager.IMPORTANCE_HIGH
             )
             manager.createNotificationChannel(channel)
