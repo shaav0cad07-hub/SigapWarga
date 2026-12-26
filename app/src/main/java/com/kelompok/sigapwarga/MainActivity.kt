@@ -47,7 +47,7 @@ class MainActivity : AppCompatActivity() {
 
         val periodicWork = PeriodicWorkRequestBuilder<ReportSyncAndReminderWorker>(12, TimeUnit.HOURS).build()
         WorkManager.getInstance(this).enqueueUniquePeriodicWork(
-            "PriOrPeriodicSyncAndReminder",
+            "SigapWargaPeriodicSyncAndReminder",
             ExistingPeriodicWorkPolicy.KEEP,
             periodicWork
         )
