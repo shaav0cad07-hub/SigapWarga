@@ -114,7 +114,7 @@ class AddReportFragment : Fragment() {
 
     private fun openCamera() {
         val imageDir = File(requireContext().filesDir, "images").apply { mkdirs() }
-        val photoFile = File(imageDir, "prior_bukti_${System.currentTimeMillis()}.jpg")
+        val photoFile = File(imageDir, "sigapwarga_bukti_${System.currentTimeMillis()}.jpg")
         val uri = FileProvider.getUriForFile(
             requireContext(),
             "${requireContext().packageName}.fileprovider",
